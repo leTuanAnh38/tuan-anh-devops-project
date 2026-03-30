@@ -7,4 +7,4 @@ CREATE TABLE IF NOT EXISTS student (
     class_name VARCHAR(50)
 );
 INSERT INTO student (fullname, student_id, class_name) 
-VALUES ('Lê Tuấn Anh', '2251220059', '22CT2');
+VALUES ('Le Tuan Anh', '2251220059', '22CT2');
